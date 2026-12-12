@@ -23,7 +23,7 @@ function Compress-Video($name, $maxWidth, $targetKbps) {
     Move-Item -Force $output $input
 }
 
-Compress-Video 'main.webm' 1280 900
+# main.mp4 is the original hero render (h264, 1280x720); it is served as-is and not re-compressed.
 Compress-Video 'truck.webm' 1280 600
 Compress-Video 'factory.webm' 1280 600
 Write-Host 'Done.'
